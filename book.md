@@ -9,18 +9,18 @@ This guide is about naming and structuring a program. It is applicable in other 
 Usually there are a a context.
 
 
-${prefix}_${struct_name}
+prefix_struct_name
 {
-    ${content}
+    content
 }
 
 With substructures with data related to the context.
 
 
 
-${prefix}_${struct_name}_${suffix}
+prefix_struct_name_suffix
 {
-    ${content}
+    content
 }
 
 
@@ -29,7 +29,7 @@ The functions operate on the data in the structures
 and have following naming convention.
 
 
-${prefix}_${struct_name}_${function_name}_${operation}
+prefix_struct_name_function_name_operation
 
 ###Variables
 
@@ -40,7 +40,7 @@ There are no absolute truth about how the arguments
 to a funcstion should be organized. But for the 
 purpose of consistency is it defined. 
 
-return_value = ${function}(input_1, input_2,..., output_1, output_2, ..., flags)
+return_value = function(input_1, input_2,..., output_1, output_2, ..., flags)
 
 The return value is used for controlling the path through the code. It could be struct filled with data or error value.  
 
@@ -50,12 +50,12 @@ A function that fails may only effect a error variable. There should not be any 
 ##Layers
 The main programming challenge in C is memory management. A good solution to manage memory is to structure the program in layers. It is not clear definition of what is a layer but a good staring point is to define is as functional system with a single purpose. 
 
-${layer_1}{$content}
+layer_1{content}
 
-${layer_2}{$content $ref_to_layer_1_content}
+layer_2{content ref_to_layer_1_content}
 
 
-${layer_3}{$content $ref_to_layer_2_content}
+layer_3{content $ref_to_layer_2_content}
 
 Layer 1 is initialized first and denationalized last. Layer 2 is initialized second and denationalized second last, and so on. 
 
