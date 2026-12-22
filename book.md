@@ -55,7 +55,7 @@ layer_1{content}
 layer_2{content ref_to_layer_1_content}
 
 
-layer_3{content $ref_to_layer_2_content}
+layer_3{content ref_to_layer_2_content}
 
 Layer 1 is initialized first and denationalized last. Layer 2 is initialized second and denationalized second last, and so on. 
 
