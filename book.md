@@ -81,3 +81,5 @@ independent_layer_result = operation(independent_layer, l1_context, l2_context)
 
 #See source code in example folder. 
 
+#A word on optimization
+Assume there are N sequential operations with execution time T. Then the time of execution is TN and optimizing I operations to a execution time of H yields an improvement of (TN-(T(N-1) + IH))/TN = 1+IH/TN. In other words; if 10 operations take 10 ms to execute, then optimizing a single operation to 1 ms will not make much of a difference unless all other processes also have a similar execution time.
